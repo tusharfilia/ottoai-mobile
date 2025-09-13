@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "TrueViewMobile",
+    "slug": "TrueViewMobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "projectId": "9ca36318-99d4-48be-b64e-10ee1a778846",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.trueview.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "TrueView uses your location to detect when you arrive at client appointments.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "TrueView needs to monitor your location to detect when you arrive at client appointments, even when the app is not open.",
+        "NSLocationAlwaysUsageDescription": "TrueView needs background location access to detect when you arrive at appointments.",
+        "UIBackgroundModes": [
+          "location",
+          "fetch",
+          "remote-notification",
+          "location",
+          "fetch",
+          "remote-notification"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "FOREGROUND_SERVICE",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.trueview.mobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "TrueView needs to monitor your location to detect when you arrive at client appointments.",
+          "locationAlwaysPermission": "TrueView needs background location access to detect when you arrive at appointments.",
+          "locationWhenInUsePermission": "TrueView uses your location to detect when you arrive at client appointments.",
+          "isIosBackgroundLocationEnabled": true
+        }
+      ]
+    ],
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9ca36318-99d4-48be-b64e-10ee1a778846"
+      }
+    },
+    "owner": "bcs.dev"
+  }
+}
